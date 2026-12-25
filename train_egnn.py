@@ -28,7 +28,7 @@ warnings.filterwarnings('ignore')
 import sys
 sys.path.append('.') 
 try:
-    from clape.model import StructuralEGNN
+    from model.model import StructuralEGNN
 except ImportError:
     from model import StructuralEGNN
 
