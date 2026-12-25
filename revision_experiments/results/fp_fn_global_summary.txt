@@ -1,0 +1,21 @@
+================================================================================
+Global FP and FN Distribution Summary (5-Fold Soft-Voting Ensemble)
+================================================================================
+
+[TE129] (N=129 proteins, 37515 residues, Optimal Threshold=0.5135)
+  Global Metrics : ROC-AUC=0.9414 | PR-AUC=0.5520 | Spe=0.9640 | Rec=0.5938 | Pre=0.5117 | F1=0.5497 | MCC=0.5205
+  Global Counts  : TP=1330, FP=1269, TN=34006, FN=910 (Global FPR=3.60%, Global FNR=40.62%)
+  Per-Protein FP : Mean=9.84 ± 7.45 | Median=8.0 (IQR: 5.0-13.0) | Max=38
+                   FP=0: 2.3% | FP<=1: 6.2% | FP<=3: 14.0% | FP<=5: 31.0% | FPR<5%: 62.0%
+  Per-Protein FN : Mean=7.05 ± 8.40 | Median=4.0 (IQR: 2.0-9.0) | Max=57
+                   FN=0: 11.6% | FN<=3: 43.4% | Median FNR=35.71%
+  Case 5K7Z_A    : Len=185, TP=14, FP=1, TN=170, FN=0 (FPR=0.58%, FNR=0.00%, F1=0.9655, MCC=0.9633)
+
+[TE181] (N=179 proteins, 74902 residues, Optimal Threshold=0.5043)
+  Global Metrics : ROC-AUC=0.9184 | PR-AUC=0.3897 | Spe=0.9597 | Rec=0.5089 | Pre=0.3567 | F1=0.4194 | MCC=0.3960
+  Global Counts  : TP=1605, FP=2895, TN=68853, FN=1549 (Global FPR=4.03%, Global FNR=49.11%)
+  Per-Protein FP : Mean=16.17 ± 19.89 | Median=9.0 (IQR: 6.0-19.0) | Max=132
+                   FP=0: 3.9% | FP<=1: 6.7% | FP<=3: 15.1% | FP<=5: 24.0% | FPR<5%: 55.3%
+  Per-Protein FN : Mean=8.65 ± 10.62 | Median=6.0 (IQR: 2.0-11.0) | Max=61
+                   FN=0: 14.0% | FN<=3: 40.8% | Median FNR=50.00%
+  Case 6L8E_A    : Len=83, TP=7, FP=0, TN=76, FN=0 (FPR=0.00%, FNR=0.00%, F1=1.0000, MCC=1.0000)
