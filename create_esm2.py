@@ -128,7 +128,6 @@ class ESMProteinEmbedder:
             model_path,
             os.path.join(current_dir, model_path),
             os.path.join(script_dir, model_path),
-            "/home/HNNU25-WCX/.cache/torch/hub/checkpoints/esm2_t36_3B_UR50D.pt",
             os.path.expanduser("~/.cache/torch/hub/checkpoints/esm2_t36_3B_UR50D.pt"),
             os.path.join(current_dir, ".cache/torch/hub/checkpoints/esm2_t36_3B_UR50D.pt"),
             os.path.join(script_dir, ".cache/torch/hub/checkpoints/esm2_t36_3B_UR50D.pt"),
